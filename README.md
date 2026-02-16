@@ -1,3 +1,4 @@
+﻿<<<<<<< HEAD
 ﻿# EchoBot
 
 Bot Framework v4 echo bot sample.
@@ -49,3 +50,4 @@ To learn more about deploying a bot to Azure, see [Deploy your bot to Azure](htt
 The files were copied and extended to integrate Azure AI Language Service 
 for sentiment analysis functionality.**
 
+Microsoft Bot Framework Echo Bot with Sentiment Analysis.
